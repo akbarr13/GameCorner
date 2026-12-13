@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1796899571 source:d:\gamecorner\kategori.cpp
+	"kategori.h"
+
+1796899571 d:\gamecorner\kategori.h
+	<iostream>
+	<string>
+
+1796899571 source:d:\gamecorner\ownership.cpp
+	"ownership.h"
+
+1796899571 d:\gamecorner\ownership.h
+	"kategori.h"
+
+1796874294 source:d:\gamecorner\main.cpp
+	"kategori.h"
+	"ownership.h"
+	"tampilan.h"
+
+1796874019 d:\gamecorner\tampilan.h
+	<iostream>
+
